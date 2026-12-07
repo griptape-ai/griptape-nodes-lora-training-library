@@ -219,7 +219,7 @@ Built on the industry-standard Kohya sd-scripts framework with:
 ## 📞 Support
 
 - **Issues**: [GitHub Issues](https://github.com/your-username/griptape-nodes-lora-training-library/issues)
-- **Griptape Community**: [Griptape Discord](https://discord.gg/griptape)
+- **Griptape Community**: [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 - **Documentation**: [Griptape Nodes Docs](https://github.com/griptape-ai/griptape-nodes)
 
 ## 🔗 Related Projects
